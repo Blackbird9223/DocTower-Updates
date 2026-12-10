@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>DocTower</title>
+        <item>
+            <title>0.1</title>
+            <pubDate>Thu, 10 Dec 2026 21:51:57 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>DocTower 0.1</h2><ul>
+<li>Updates mit Sparkle</li>
+<li>Hinweise und Bereiche in den Einstellungen, erweiterte Hinweise</li>
+<li>Einrichtungsassistent auf aktuellen Stand</li>
+<li>Dev-Variante, bessere Ordnerwahl, Absender-Ordner, Testläufe 7–11</li>
+<li>Erweiterungen nach 0.1</li>
+</ul>
+]]></description>
+            <enclosure url="https://blackbird9223.github.io/DocTower-Updates/DocTower-0.1.zip" length="2552743" type="application/octet-stream" sparkle:edSignature="0wtapfD2TsJ9UMR0bDXOOeBtkL2kLgwK7EwHi5lZocwDq0XX0QFk4c+C79T0AMYqC3Jr6Wi2cNoqGDQYNqwpAQ=="/>
+        </item>
+    </channel>
+</rss>
