@@ -3,6 +3,21 @@
     <channel>
         <title>DocTower</title>
         <item>
+            <title>0.2</title>
+            <pubDate>Thu, 10 Dec 2026 22:03:36 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>DocTower 0.2</h2><ul>
+</ul>
+]]></description>
+            <enclosure url="https://blackbird9223.github.io/DocTower-Updates/DocTower-0.2.zip" length="2552744" type="application/octet-stream" sparkle:edSignature="PsUAu8fH0hPEPr05kirXNCbgx8Fp6clo0vvD2GEWAjTX64ucQ+I7VrkZKzrNF+3HfPE3TqodabT7M+Pl2y0JBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://blackbird9223.github.io/DocTower-Updates/DocTower2-1.delta" sparkle:deltaFrom="1" length="2862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LM+sTKpeBtNlZwr9B1ZfLRqpe2qCdp7M0JMqOVkmrVJwTlu/H+JjbNDtT1GMrF0TAYqj7+1+JKyxokvnuP7fAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1</title>
             <pubDate>Thu, 10 Dec 2026 21:51:57 +0100</pubDate>
             <sparkle:version>1</sparkle:version>
